@@ -18,4 +18,13 @@ TODO
 
 ### Minutes of Meetings
 
+#### Meeting 1 - 09/21/2022 - 30 mins 
+- General discussion on project goal.
+- Discuss any setup issues we faced following the tutorial.
+ 
+#### Meeting 2 - 09/28/2022 - 30 mins
+- Discussed possible data stores we could use to save our extracted data. (Task not completed: requires further clarifications from professor)
+- Assigned new tasks to each member.
+
+
 
