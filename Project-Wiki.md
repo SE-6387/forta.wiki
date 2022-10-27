@@ -32,7 +32,7 @@ TODO
 - Set a two week goal to finish looking into our respective bots and sharing updates about unique findings.
 
 #### Meeting 4 - 10/12/2022 - 30 mins
-- 
+- Shared individual progress reports on bot code analysis and discussed on how to formulate the logic by building a legend.
 
 #### Meeting 5 - 10/19/2022 - 30 mins
 - Pair programmed the crawler to extract the Typescript API of node package "forta-agent"
