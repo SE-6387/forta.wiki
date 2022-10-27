@@ -35,11 +35,11 @@ TODO
 #### Meeting 4 - 10/12/2022 - 30 mins
 - Shared individual progress reports on bot code analysis and discussed on how to formulate the logic by building a legend.
 
-#### Meeting 5 - 10/19/2022 - 30 mins
+#### Meeting 5 - 10/19/2022 - 60 mins
 - Pair programmed the crawler to extract the Typescript API of node package "forta-agent"
 - Discussed on how we would use this info to now target specific sections of the code. 
 
-#### Meeting 6 - 10/26/2022 - 30 mins
+#### Meeting 6 - 10/26/2022 - 60 mins
 - Pair programmed the bot code search script.
 - Updated our tasks with more info on discussed on how we would go about using a syntax analyzer tool to help automate the code analysis.
 
