@@ -43,3 +43,7 @@ TODO
 - Pair programmed the bot code search script.
 - Updated our tasks with more info on discussed on how we would go about using a syntax analyzer tool to help automate the code analysis.
 
+#### Meeting 7 - 11/02/2022 - 40 mins
+- Discussed which protocols to target. 
+- Decided on the data parameters to collect for the selected protocols.
+
