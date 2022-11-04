@@ -1,4 +1,4 @@
-| Protocol | Count |
+| Protocol | Count | 
 |------|--------|
 | Aave | 4 |
 | bnbx | 3 |
