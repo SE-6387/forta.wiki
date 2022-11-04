@@ -1,5 +1,3 @@
-| [protocol name] | [bot count] |
-
 Aave | 4 
 ****
 bnbx | 3
