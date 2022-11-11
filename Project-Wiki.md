@@ -48,6 +48,6 @@ TODO
 - Decided on the data parameters to collect for the selected protocols.
 
 #### Meeting 8 - 11/10/2022 - 20 mins
-- Reviewed the protocols and data parameters. 
+- Reviewed the protocols and data parameters, managed to extract bot rules. 
 - Generally discussed where the next step goes.
 
