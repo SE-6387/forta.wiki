@@ -47,3 +47,7 @@ TODO
 - Discussed which protocols to target. 
 - Decided on the data parameters to collect for the selected protocols.
 
+#### Meeting 8 - 11/10/2022 - 20 mins
+- Reviewed the protocols and data parameters. 
+- Generally discussed where the next step goes.
+
