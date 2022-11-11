@@ -1,6 +1,6 @@
 | Protocol | Count | 
 |------|--------|
-| Aave | 4 |
+| Aave | 4 | 
 | bnbx | 3 |
 | compound iii | 2 |
 | dai bridge | 3 |
