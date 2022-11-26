@@ -51,3 +51,8 @@ TODO
 - Reviewed the protocols and data parameters, managed to extract bot rules. 
 - Generally discussed where the next step goes.
 
+#### Meeting 9 - 11/16/2022 - 90 mins
+- Discussed about the working of side chains like ChainLink protocol. 
+- Worked on the fort bot monitoring ChainLink events.
+- Worked on the presentation for Iteration 2.
+
