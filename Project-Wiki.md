@@ -11,11 +11,17 @@
 
 ### Iteration 1
 10/28/2022
-TODO
+
+Click [here](https://github.com/SE-6387/forta/blob/main/presentations/forta%20bot%20-%20iteration%201.pptx) for the presentation slides. 
+
 ### Iteration 2
-TODO
-### Iteration 3
-TODO
+11/18/2022
+
+Click [here](https://github.com/SE-6387/forta/blob/main/presentations/forta%20bot%20-%20iteration%202.pptx) for the presentation slides.
+
+### Iteration 3 (Final Presentation)
+12/02/2022
+
 
 ### Minutes of Meetings
 
