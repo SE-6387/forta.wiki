@@ -22,6 +22,8 @@ Click [here](https://github.com/SE-6387/forta/blob/main/presentations/forta%20bo
 ### Iteration 3 (Final Presentation)
 12/02/2022
 
+Click [here](https://github.com/SE-6387/forta/tree/main/presentations/final%20presentation) for all the files related to the final submission.
+
 
 ### Minutes of Meetings
 
