@@ -66,3 +66,8 @@ Click [here](https://github.com/SE-6387/forta/blob/main/presentations/forta%20bo
 - Discussed the final presentation
 - Did a mock presentation
 - Discussed final documentation
+
+### Meeting 11 - 12/02/2022 - 30 mins
+- Final meeting.
+- Went over the presentation and documentation.
+
