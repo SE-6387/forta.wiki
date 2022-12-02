@@ -63,6 +63,6 @@ Click [here](https://github.com/SE-6387/forta/blob/main/presentations/forta%20bo
 - Worked on the presentation for Iteration 2.
 
 ### Meeting 10 - 12/01/2022 - 120 mins
-_ Discussed the final presentation
+- Discussed the final presentation
 - Did a mock presentation
 - Discussed final documentation
