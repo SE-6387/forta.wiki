@@ -58,7 +58,11 @@ Click [here](https://github.com/SE-6387/forta/blob/main/presentations/forta%20bo
 - Generally discussed where the next step goes.
 
 #### Meeting 9 - 11/16/2022 - 90 mins
-- Discussed about the working of side chains like ChainLink protocol. 
+- Discussed the working of side chains like ChainLink protocol. 
 - Worked on the fort bot monitoring ChainLink events.
 - Worked on the presentation for Iteration 2.
 
+### Meeting 10 - 12/01/2022 - 120 mins
+_ Discussed the final presentation
+- Did a mock presentation
+- Discussed final documentation
