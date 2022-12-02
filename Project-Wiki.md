@@ -64,12 +64,12 @@ Click [here](https://github.com/SE-6387/forta/tree/main/presentations/final%20pr
 - Worked on the fort bot monitoring ChainLink events.
 - Worked on the presentation for Iteration 2.
 
-### Meeting 10 - 12/01/2022 - 120 mins
+#### Meeting 10 - 12/01/2022 - 120 mins
 - Discussed the final presentation
 - Did a mock presentation
 - Discussed final documentation
 
-### Meeting 11 - 12/02/2022 - 30 mins
+#### Meeting 11 - 12/02/2022 - 30 mins
 - Final meeting.
 - Went over the presentation and documentation.
 
